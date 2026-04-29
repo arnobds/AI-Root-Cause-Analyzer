@@ -1,6 +1,6 @@
 # 🔍 AI Root Cause Analyzer
 
-An AI-powered DevOps incident analyzer built with Node.js + Express and Llama 3 via Groq. Paste logs, metrics, and error traces — get root cause analysis and fix steps in seconds.
+An AI-powered DevOps incident analyzer built with Node.js + Express and Llama 3 via Groq. Paste logs, metrics, and error traces -> get root cause analysis and fix steps in seconds.
 
 ## Features
 

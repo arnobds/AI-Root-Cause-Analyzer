@@ -16,8 +16,8 @@ An AI-powered DevOps incident analyzer built with Node.js + Express and Llama 3 
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/YOUR_USERNAME/ai-root-cause-analyzer.git
-cd ai-root-cause-analyzer
+git clone https://github.com/arnobds/AI-Root-Cause-Analyzer.git
+cd AI-Root-Cause-Analyzer
 ```
 
 ### 2. Install dependencies
